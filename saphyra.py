@@ -3511,7 +3511,7 @@ else:
         sys.exit()
     host = m.group(1)
 
-    for i in range(700):
+    for i in range(100000000000000000000000000):
         t = HTTPThread()
         t.start()
     t = MonitorThread()
